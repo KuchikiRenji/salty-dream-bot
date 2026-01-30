@@ -1,7 +1,10 @@
 ![PyPI - Python Version](https://img.shields.io/pypi/pyversions/py-cord?style=for-the-badge) ![GitHub](https://img.shields.io/github/license/nekooooooooo/salty-dream-bot?style=for-the-badge) ![GitHub last commit](https://img.shields.io/github/last-commit/nekooooooooo/salty-dream-bot?style=for-the-badge)
 
 # Salty Dream Bot
-A simple, unoptimized locally run Stable Diffusion discord bot
+
+**Topic:** Discord bot · Stable Diffusion · AI image generation · Python · AUTOMATIC1111 WebUI API
+
+**Description:** Salty Dream Bot is a Python Discord bot that generates AI art using Stable Diffusion via the AUTOMATIC1111 WebUI API. Run it locally to create images from text (txt2img), transform images (img2img), interrogate images with CLIP/DeepDanbooru, and view PNG metadata—all from Discord slash commands. Built with py-cord, async API calls, and a modular cog architecture.
 
 ![](https://raw.githubusercontent.com/nekooooooooo/nekooooooooo.github.io/master/pics/preview_dream_bot_2.png)
 
@@ -56,6 +59,11 @@ NEGATIVEPROMPT = default negative prompt for generations
 - AUTOMATIC1111, and all the contributors of the [Web UI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)
 - Kilvoctu, for the [API guide](https://github.com/AUTOMATIC1111/stable-diffusion-webui/discussions/3734#discussioncomment-3976954) and their implementation of the API with [Aiya Bot](https://github.com/Kilvoctu/aiyabot)
 - mix1009, for their [python API client library](https://github.com/mix1009/sdwebuiapi)
+
+## Resume
+
+- **[RESUME.md](RESUME.md)** — Markdown resume (KuchikiRenji)
+- **[resume/index.html](resume/index.html)** — SEO-optimized HTML resume (for GitHub Pages or personal site). Includes meta description, keywords, Open Graph, and JSON-LD for better search visibility.
 
 ## To Do
 - [ ] Optimize code
